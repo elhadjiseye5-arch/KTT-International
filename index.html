@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTT International — Transit, transport et cargo Chine–Dakar</title>
+<meta name="claude:search" content="Site web bilingue français/anglais d'un transitaire basé à Dakar : transit et dédouanement, cargo depuis la Chine, futurs services de paiement. On y suit une expédition par référence, on demande un devis en trois étapes et on contacte l'équipe sur WhatsApp. Design bleu marine, rose et rouge avec une porte de conteneur et un trajet Chine–Dakar animé au défilement. Site vitrine logistique, freight forwarder website.">
+<meta name="description" content="KTT International, transitaire à Dakar&nbsp;: dédouanement, transport, cargo depuis la Chine et suivi des marchandises.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+
+<header class="top">
+  <a href="#home" class="brand" aria-label="KTT International, accueil">
+    <img src="assets/logo.jpg" alt="KTT International" width="96" height="64">
+  </a>
+  <nav class="nav" id="nav" aria-label="Principale">
+    <a href="#transit"><span lang="fr">Transit</span><span lang="en">Transit</span></a>
+    <a href="#china-cargo">China Cargo</a>
+    <a href="#paiements"><span lang="fr">Paiements</span><span lang="en">Payments</span></a>
+    <a href="#suivi"><span lang="fr">Suivi</span><span lang="en">Tracking</span></a>
+    <a href="#partenaires"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="top-actions">
+    <button class="lang" id="langBtn" type="button" aria-label="Changer de langue / Switch language">
+      <span class="lang-opt" data-l="fr">FR</span><span class="lang-opt" data-l="en">EN</span>
+    </button>
+    <a href="#espace-client" class="account"><span lang="fr">Espace client</span><span lang="en">Client area</span></a>
+    <a href="#devis" class="btn btn-crimson btn-sm"><span lang="fr">Demander un devis</span><span lang="en">Get a quote</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= ACCUEIL ================= -->
+<section class="page" data-page="home">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="hero-kicker"><span lang="fr">Transitaire à Dakar · Plateau, avenue Malick Sy</span><span lang="en">Freight forwarder in Dakar · Plateau, avenue Malick Sy</span></p>
+      <h1 class="display">
+        <span lang="fr">De Guangzhou au Port de Dakar, une seule clé.</span>
+        <span lang="en">From Guangzhou to the Port of Dakar, one key.</span>
+      </h1>
+      <p class="lead">
+        <span lang="fr">KTT reçoit vos marchandises en Chine, les expédie, les dédouane au Sénégal et les livre jusqu'à votre magasin. Un seul interlocuteur, une seule référence de suivi.</span>
+        <span lang="en">KTT receives your goods in China, ships them, clears them through Senegalese customs and delivers them to your door. One contact, one tracking reference.</span>
+      </p>
+      <div class="hero-cta">
+        <a href="#devis" class="btn btn-navy"><span lang="fr">Demander un devis</span><span lang="en">Request a quote</span></a>
+        <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-ghost js-wa"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><use href="#i-wa"/></svg><span lang="fr">Écrire sur WhatsApp</span><span lang="en">Message on WhatsApp</span></a>
+      </div>
+    </div>
+
+    <form class="door" id="heroTrack" autocomplete="off">
+      <div class="door-ribs" aria-hidden="true"></div>
+      <div class="door-plate">
+        <label for="heroRef" class="door-label"><span lang="fr">Où est ma marchandise&nbsp;?</span><span lang="en">Where are my goods?</span></label>
+        <div class="door-field">
+          <input id="heroRef" name="ref" placeholder="KTT-24871" data-ph-fr="Référence KTT, ex. KTT-24871" data-ph-en="KTT reference, e.g. KTT-24871" required>
+          <button class="btn btn-crimson" type="submit"><span lang="fr">Suivre</span><span lang="en">Track</span></button>
+        </div>
+        <p class="door-hint"><span lang="fr">Essayez la démo&nbsp;: KTT-24871 ou KTT-24790</span><span lang="en">Try the demo: KTT-24871 or KTT-24790</span></p>
+      </div>
+      <div class="door-bars" aria-hidden="true"><i></i><i></i></div>
+      <p class="door-stencil" aria-hidden="true">KTTU 220 1 · 40' HC</p>
+    </form>
+  </div>
+
+  <!-- signature: le trajet -->
+  <div class="voyage" id="voyage">
+    <div class="voyage-sticky">
+      <div class="voyage-head">
+        <h2 class="h2"><span lang="fr">Ce que suit votre référence KTT</span><span lang="en">What your KTT reference follows</span></h2>
+        <p class="muted"><span lang="fr">Faites défiler&nbsp;: le conteneur part de Chine et arrive chez vous, à l'image du suivi réel.</span><span lang="en">Scroll: the container leaves China and reaches you, just like real tracking.</span></p>
+      </div>
+      <div class="voyage-stage">
+        <svg class="route" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <pattern id="waves" width="28" height="10" patternUnits="userSpaceOnUse">
+              <path d="M0 5 Q7 0 14 5 T28 5" fill="none" stroke="#B6C2D1" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect x="430" y="40" width="420" height="300" rx="150" fill="url(#waves)" opacity=".55"/>
+          <path id="routeBase" d="M1130 110 C 1040 60 960 200 860 180 S 680 60 560 150 S 360 320 250 250 S 120 150 70 220" fill="none" stroke="#B6C2D1" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <path id="routeDone" d="M1130 110 C 1040 60 960 200 860 180 S 680 60 560 150 S 360 320 250 250 S 120 150 70 220" fill="none" stroke="#B3123E" stroke-width="5" stroke-linecap="round"/>
+          <g id="stops"></g>
+          <g id="box">
+            <rect x="-26" y="-15" width="52" height="30" rx="3" fill="#10294F"/>
+            <g stroke="#3B5683" stroke-width="2"><path d="M-17 -10v20M-9 -10v20M-1 -10v20M7 -10v20M15 -10v20"/></g>
+            <rect x="-26" y="-15" width="52" height="5" fill="#B3123E"/>
+          </g>
+          <text x="1130" y="70" class="route-city" text-anchor="middle">Guangzhou</text>
+          <text x="70" y="275" class="route-city" text-anchor="middle">Dakar</text>
+        </svg>
+      </div>
+      <ol class="voyage-steps" id="voyageSteps"></ol>
+    </div>
+  </div>
+
+  <!-- trois pôles -->
+  <div class="poles wrap">
+    <h2 class="h2"><span lang="fr">Trois métiers, un seul dossier</span><span lang="en">Three services, one file</span></h2>
+    <div class="poles-grid">
+      <a class="pole pole-log" href="#transit">
+        <span class="pole-tag">KTT Logistics</span>
+        <h3><span lang="fr">Transit, douane et livraison au Sénégal</span><span lang="en">Transit, customs and delivery in Senegal</span></h3>
+        <p><span lang="fr">Déclarations, enlèvement au Port de Dakar ou à l'AIBD, transport par notre parc et livraison partout au Sénégal et vers le Mali.</span><span lang="en">Declarations, pick-up at Dakar Port or AIBD airport, transport with our own fleet and delivery across Senegal and to Mali.</span></p>
+        <span class="pole-go"><span lang="fr">Voir le transit</span><span lang="en">See transit</span></span>
+      </a>
+      <a class="pole pole-cn" href="#china-cargo">
+        <span class="pole-tag">KTT China Cargo</span>
+        <h3><span lang="fr">Vos achats en Chine, regroupés et expédiés</span><span lang="en">Your China purchases, consolidated and shipped</span></h3>
+        <p><span lang="fr">Notre partenaire exclusif reçoit vos colis, les enregistre, les consolide et charge le conteneur pour Dakar.</span><span lang="en">Our exclusive partner receives your parcels, registers them, consolidates and loads the container for Dakar.</span></p>
+        <span class="pole-go"><span lang="fr">Expédier depuis la Chine</span><span lang="en">Ship from China</span></span>
+      </a>
+      <a class="pole pole-pay" href="#paiements">
+        <span class="pole-tag">KTT Payment Services <em class="soon"><span lang="fr">bientôt</span><span lang="en">soon</span></em></span>
+        <h3><span lang="fr">Régler vos frais portuaires sans vous déplacer</span><span lang="en">Pay port charges without travelling</span></h3>
+        <p><span lang="fr">Factures maritimes, magasinage, manutention et transport, via des partenaires de paiement agréés.</span><span lang="en">Shipping invoices, storage, handling and transport fees, through licensed payment partners.</span></p>
+        <span class="pole-go"><span lang="fr">En savoir plus</span><span lang="en">Learn more</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="facts wrap">
+    <div class="fact"><b>20' · 40' · 40' HC</b><span lang="fr">Conteneurs tous formats, frigorifiques compris</span><span lang="en">All container sizes, reefers included</span></div>
+    <div class="fact"><b><span lang="fr">Mer · Air · Route</span><span lang="en">Sea · Air · Road</span></b><span lang="fr">Groupage LCL, complet FCL, aérien express</span><span lang="en">LCL groupage, FCL, express air</span></div>
+    <div class="fact"><b><span lang="fr">Parc propre</span><span lang="en">Own fleet</span></b><span lang="fr">Camions KTT et transporteurs partenaires</span><span lang="en">KTT trucks and partner carriers</span></div>
+    <div class="fact"><b>FR · EN · Wolof</b><span lang="fr">On vous répond dans votre langue</span><span lang="en">We answer in your language</span></div>
+  </div>
+
+  <div class="band wrap">
+    <div>
+      <h2 class="h2 on-dark"><span lang="fr">Un conteneur bloqué au port ? Parlons-en maintenant.</span><span lang="en">Container stuck at the port? Let's talk now.</span></h2>
+      <p class="on-dark-muted"><span lang="fr">Envoyez votre connaissement (BL) sur WhatsApp, un déclarant KTT vous rappelle.</span><span lang="en">Send your bill of lading on WhatsApp and a KTT declarant will call you back.</span></p>
+    </div>
+    <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-rose js-wa"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><use href="#i-wa"/></svg><span lang="fr">Envoyer mon BL</span><span lang="en">Send my BL</span></a>
+  </div>
+</section>
+
+<!-- ================= TRANSIT ================= -->
+<section class="page" data-page="transit" hidden>
+  <header class="page-head wrap">
+    <p class="crumb">KTT Logistics</p>
+    <h1 class="display-s"><span lang="fr">Transit et dédouanement au Sénégal</span><span lang="en">Transit and customs clearance in Senegal</span></h1>
+    <p class="lead"><span lang="fr">Du déchargement au Port autonome de Dakar jusqu'à la livraison, KTT gère les formalités et le transport pour les importateurs, commerçants et entreprises.</span><span lang="en">From unloading at the Port of Dakar to delivery, KTT handles formalities and transport for importers, traders and companies.</span></p>
+  </header>
+
+  <div class="wrap split">
+    <div>
+      <h2 class="h3"><span lang="fr">Ce que nous prenons en charge</span><span lang="en">What we handle</span></h2>
+      <ul class="checks">
+        <li><span lang="fr">Déclaration en douane et suivi du dossier jusqu'au bon à enlever</span><span lang="en">Customs declaration and follow-up until release</span></li>
+        <li><span lang="fr">Échange avec les compagnies maritimes&nbsp;: BL, échange de connaissement, restitution du conteneur vide</span><span lang="en">Shipping line formalities: BL, delivery order, empty container return</span></li>
+        <li><span lang="fr">Enlèvement au Port de Dakar, au terminal ou à l'aéroport AIBD</span><span lang="en">Pick-up at Dakar Port, terminal or AIBD airport</span></li>
+        <li><span lang="fr">Transport avec notre parc et nos transporteurs partenaires</span><span lang="en">Transport with our fleet and partner carriers</span></li>
+        <li><span lang="fr">Livraison à Dakar, Thiès, Touba, Kaolack, Saint-Louis, Ziguinchor et en transit vers Bamako</span><span lang="en">Delivery to Dakar, Thiès, Touba, Kaolack, Saint-Louis, Ziguinchor and transit to Bamako</span></li>
+        <li><span lang="fr">Conteneurs tous formats&nbsp;: 20', 40', 40' HC, frigorifiques, hors gabarit</span><span lang="en">All containers: 20', 40', 40' HC, reefers, out-of-gauge</span></li>
+      </ul>
+    </div>
+    <aside class="docs-card">
+      <h2 class="h3"><span lang="fr">Documents à préparer</span><span lang="en">Documents to prepare</span></h2>
+      <ul class="doc-list">
+        <li><span lang="fr">Connaissement (BL) ou LTA pour l'aérien</span><span lang="en">Bill of lading or air waybill</span></li>
+        <li><span lang="fr">Facture commerciale</span><span lang="en">Commercial invoice</span></li>
+        <li><span lang="fr">Liste de colisage</span><span lang="en">Packing list</span></li>
+        <li><span lang="fr">NINEA de l'importateur</span><span lang="en">Importer's NINEA</span></li>
+        <li><span lang="fr">Certificat d'origine, si demandé</span><span lang="en">Certificate of origin, if required</span></li>
+      </ul>
+      <p class="small muted"><span lang="fr">Les droits et taxes sont réglés par les circuits officiels de la Douane sénégalaise.</span><span lang="en">Duties and taxes are paid through official Senegalese customs channels.</span></p>
+    </aside>
+  </div>
+
+  <div class="wrap">
+    <h2 class="h3"><span lang="fr">Comment se déroule un dédouanement</span><span lang="en">How clearance works</span></h2>
+    <ol class="steps">
+      <li><b><span lang="fr">Vous nous transmettez le BL</span><span lang="en">You send us the BL</span></b><span lang="fr">Par WhatsApp, e-mail ou dans votre espace client.</span><span lang="en">By WhatsApp, email or your client area.</span></li>
+      <li><b><span lang="fr">Nous établissons la déclaration</span><span lang="en">We file the declaration</span></b><span lang="fr">Vérification des documents et estimation des droits.</span><span lang="en">Document check and duty estimate.</span></li>
+      <li><b><span lang="fr">Contrôle et bon à enlever</span><span lang="en">Inspection and release</span></b><span lang="fr">Visite douanière si nécessaire, puis mainlevée.</span><span lang="en">Customs inspection if needed, then release.</span></li>
+      <li><b><span lang="fr">Enlèvement et livraison</span><span lang="en">Pick-up and delivery</span></b><span lang="fr">Votre marchandise part en camion vers l'adresse convenue.</span><span lang="en">Your goods leave by truck to the agreed address.</span></li>
+    </ol>
+  </div>
+  <div class="wrap page-cta">
+    <a href="#devis" class="btn btn-navy"><span lang="fr">Demander un devis de transit</span><span lang="en">Request a transit quote</span></a>
+  </div>
+</section>
+
+<!-- ================= CHINA CARGO ================= -->
+<section class="page" data-page="china-cargo" hidden>
+  <header class="page-head wrap">
+    <p class="crumb">KTT China Cargo</p>
+    <h1 class="display-s"><span lang="fr">Achetez en Chine, on s'occupe du reste</span><span lang="en">Buy in China, we handle the rest</span></h1>
+    <p class="lead"><span lang="fr">Notre partenaire cargo exclusif en Chine reçoit les marchandises de vos fournisseurs, les regroupe et prépare l'expédition vers Dakar. KTT prend le relais à l'arrivée.</span><span lang="en">Our exclusive cargo partner in China receives goods from your suppliers, consolidates them and prepares the shipment to Dakar. KTT takes over on arrival.</span></p>
+  </header>
+
+  <div class="wrap">
+    <div class="cn-flow">
+      <div class="cn-side">
+        <h2 class="h3"><span lang="fr">En Chine</span><span lang="en">In China</span></h2>
+        <ol class="steps steps-v">
+          <li><b><span lang="fr">Réception</span><span lang="en">Reception</span></b><span lang="fr">Votre fournisseur livre à l'entrepôt partenaire.</span><span lang="en">Your supplier delivers to the partner warehouse.</span></li>
+          <li><b><span lang="fr">Enregistrement</span><span lang="en">Registration</span></b><span lang="fr">Chaque colis reçoit une référence liée à votre dossier KTT.</span><span lang="en">Each parcel gets a reference linked to your KTT file.</span></li>
+          <li><b>Consolidation</b><span lang="fr">Regroupement avec d'autres clients, selon vos instructions.</span><span lang="en">Grouped with other clients, per your instructions.</span></li>
+          <li><b><span lang="fr">Chargement</span><span lang="en">Loading</span></b><span lang="fr">Conteneur maritime ou fret aérien, selon le mode choisi.</span><span lang="en">Sea container or air freight, as agreed.</span></li>
+        </ol>
+      </div>
+      <div class="cn-sea" aria-hidden="true"><span lang="fr">en mer</span><span lang="en">at sea</span></div>
+      <div class="cn-side cn-sn">
+        <h2 class="h3"><span lang="fr">Au Sénégal</span><span lang="en">In Senegal</span></h2>
+        <ol class="steps steps-v" start="5">
+          <li><b><span lang="fr">Arrivée à Dakar</span><span lang="en">Arrival in Dakar</span></b><span lang="fr">Déchargement au port ou à l'AIBD.</span><span lang="en">Unloading at port or AIBD.</span></li>
+          <li><b><span lang="fr">Dédouanement</span><span lang="en">Clearance</span></b><span lang="fr">Formalités gérées par KTT selon votre mandat.</span><span lang="en">Formalities handled by KTT under your mandate.</span></li>
+          <li><b><span lang="fr">Livraison</span><span lang="en">Delivery</span></b><span lang="fr">Retrait à notre point ou livraison à domicile.</span><span lang="en">Pick-up at our point or home delivery.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap split">
+    <div>
+      <h2 class="h3"><span lang="fr">Consignes d'envoi à donner à votre fournisseur</span><span lang="en">Shipping instructions for your supplier</span></h2>
+      <ul class="checks">
+        <li><span lang="fr">Indiquer votre code client KTT sur chaque carton</span><span lang="en">Write your KTT client code on every carton</span></li>
+        <li><span lang="fr">Joindre la facture et la liste de colisage</span><span lang="en">Include the invoice and packing list</span></li>
+        <li><span lang="fr">Emballage solide, adapté au transport maritime</span><span lang="en">Sturdy packaging suitable for sea freight</span></li>
+        <li><span lang="fr">Nous prévenir du numéro de suivi local (Express chinois)</span><span lang="en">Share the local Chinese courier tracking number</span></li>
+      </ul>
+    </div>
+    <aside class="docs-card warn">
+      <h2 class="h3"><span lang="fr">Marchandises refusées</span><span lang="en">Prohibited goods</span></h2>
+      <p><span lang="fr">Produits inflammables, batteries seules, contrefaçons, armes, produits interdits à l'importation au Sénégal. En cas de doute, demandez-nous avant l'achat.</span><span lang="en">Flammables, loose batteries, counterfeits, weapons and goods banned from import into Senegal. If unsure, ask us before buying.</span></p>
+    </aside>
+  </div>
+  <div class="wrap">
+    <div class="eta">
+      <div><b><span lang="fr">Maritime groupage</span><span lang="en">Sea groupage</span></b><span>≈ 45–60 <span lang="fr">jours</span><span lang="en">days</span></span></div>
+      <div><b><span lang="fr">Maritime complet</span><span lang="en">Sea FCL</span></b><span>≈ 35–45 <span lang="fr">jours</span><span lang="en">days</span></span></div>
+      <div><b><span lang="fr">Aérien</span><span lang="en">Air</span></b><span>≈ 7–12 <span lang="fr">jours</span><span lang="en">days</span></span></div>
+      <p class="small muted"><span lang="fr">Délais indicatifs, confirmés dans chaque devis.</span><span lang="en">Indicative lead times, confirmed in each quote.</span></p>
+    </div>
+  </div>
+  <div class="wrap page-cta">
+    <a href="#devis" class="btn btn-navy"><span lang="fr">Obtenir mon code client et un devis</span><span lang="en">Get my client code and a quote</span></a>
+  </div>
+</section>
+
+<!-- ================= PAIEMENTS ================= -->
+<section class="page" data-page="paiements" hidden>
+  <header class="page-head wrap">
+    <p class="crumb">KTT Payment Services</p>
+    <h1 class="display-s"><span lang="fr">Payer vos frais logistiques depuis votre téléphone</span><span lang="en">Pay your logistics fees from your phone</span></h1>
+    <p class="lead"><span lang="fr">Un service en préparation pour régler les factures liées à vos expéditions, sans file d'attente au port.</span><span lang="en">A service in preparation to settle shipment-related invoices without queuing at the port.</span></p>
+  </header>
+  <div class="wrap">
+    <div class="pay-grid">
+      <div class="pay-item"><b><span lang="fr">Factures maritimes</span><span lang="en">Shipping line invoices</span></b><span lang="fr">Frais de compagnie, échange de BL</span><span lang="en">Carrier charges, delivery orders</span></div>
+      <div class="pay-item"><b><span lang="fr">Magasinage</span><span lang="en">Storage</span></b><span lang="fr">Frais de terminal et d'entreposage</span><span lang="en">Terminal and warehouse fees</span></div>
+      <div class="pay-item"><b><span lang="fr">Manutention</span><span lang="en">Handling</span></b><span lang="fr">Chargement, déchargement, empotage</span><span lang="en">Loading, unloading, stuffing</span></div>
+      <div class="pay-item"><b><span lang="fr">Transport</span><span lang="en">Transport</span></b><span lang="fr">Factures de livraison KTT et partenaires</span><span lang="en">KTT and partner delivery invoices</span></div>
+      <div class="pay-item dim"><b><span lang="fr">Transfert et change</span><span lang="en">Transfers and FX</span></b><span lang="fr">Paiement fournisseurs en Chine, sous réserve d'autorisation</span><span lang="en">Supplier payments in China, subject to authorisation</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="legal">
+      <h2 class="h3"><span lang="fr">Un cadre sécurisé et conforme</span><span lang="en">A secure, compliant framework</span></h2>
+      <p><span lang="fr">Les paiements seront opérés par une banque ou un établissement de paiement agréé par la BCEAO dans l'espace UEMOA. KTT n'encaisse ni ne conserve de fonds pour le compte de tiers avant d'avoir obtenu les autorisations requises. Les droits et taxes de douane restent payés par les circuits officiels.</span><span lang="en">Payments will be processed by a bank or payment institution licensed by the BCEAO in the WAEMU zone. KTT does not collect or hold third-party funds before obtaining the required authorisations. Customs duties remain payable through official channels.</span></p>
+      <p class="small"><span lang="fr">Identification du client (KYC) et contrôles anti-blanchiment appliqués à chaque opération.</span><span lang="en">Client identification (KYC) and anti-money-laundering checks apply to every transaction.</span></p>
+    </div>
+    <form class="notify" id="notifyForm">
+      <label for="notifyTel"><span lang="fr">Être prévenu à l'ouverture</span><span lang="en">Get notified at launch</span></label>
+      <div class="door-field">
+        <input id="notifyTel" type="tel" required data-ph-fr="Numéro WhatsApp, ex. 77 123 45 67" data-ph-en="WhatsApp number, e.g. 77 123 45 67">
+        <button class="btn btn-navy" type="submit"><span lang="fr">Me prévenir</span><span lang="en">Notify me</span></button>
+      </div>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= SUIVI ================= -->
+<section class="page" data-page="suivi" hidden>
+  <header class="page-head wrap">
+    <h1 class="display-s"><span lang="fr">Suivre une expédition</span><span lang="en">Track a shipment</span></h1>
+    <p class="lead"><span lang="fr">Une seule référence KTT pour tout le trajet. Vous pouvez y rattacher la référence du cargo en Chine, du transporteur ou le numéro de conteneur.</span><span lang="en">One KTT reference for the whole journey. You can link the China cargo reference, carrier reference or container number to it.</span></p>
+  </header>
+  <div class="wrap">
+    <form class="track-form" id="trackForm" autocomplete="off">
+      <div class="tf-field">
+        <label for="trackRef"><span lang="fr">Référence KTT</span><span lang="en">KTT reference</span></label>
+        <input id="trackRef" required data-ph-fr="ex. KTT-24871" data-ph-en="e.g. KTT-24871">
+      </div>
+      <div class="tf-field">
+        <label for="trackSub"><span lang="fr">Référence partenaire ou conteneur (facultatif)</span><span lang="en">Partner or container reference (optional)</span></label>
+        <input id="trackSub" data-ph-fr="ex. CN-GZ-55102 ou MSCU4471223" data-ph-en="e.g. CN-GZ-55102 or MSCU4471223">
+      </div>
+      <button class="btn btn-crimson" type="submit"><span lang="fr">Afficher le suivi</span><span lang="en">Show tracking</span></button>
+    </form>
+    <div id="trackResult" class="track-result" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ================= DEVIS ================= -->
+<section class="page" data-page="devis" hidden>
+  <header class="page-head wrap">
+    <h1 class="display-s"><span lang="fr">Demande de devis</span><span lang="en">Quote request</span></h1>
+    <p class="lead"><span lang="fr">Trois étapes, environ deux minutes. Vous recevez un accusé de réception avec un numéro de demande.</span><span lang="en">Three steps, about two minutes. You receive an acknowledgement with a request number.</span></p>
+  </header>
+  <div class="wrap">
+    <form class="quote" id="quoteForm" novalidate>
+      <ol class="q-progress" aria-hidden="true">
+        <li class="on"><span lang="fr">Marchandise</span><span lang="en">Goods</span></li>
+        <li><span lang="fr">Trajet</span><span lang="en">Route</span></li>
+        <li><span lang="fr">Coordonnées</span><span lang="en">Contact</span></li>
+      </ol>
+
+      <fieldset class="q-step" data-step="0">
+        <legend class="h3"><span lang="fr">Votre marchandise</span><span lang="en">Your goods</span></legend>
+        <div class="field">
+          <span class="lbl"><span lang="fr">Service souhaité</span><span lang="en">Service needed</span></span>
+          <div class="chips">
+            <label><input type="radio" name="service" value="china" checked><span>China Cargo</span></label>
+            <label><input type="radio" name="service" value="transit"><span lang="fr">Transit / douane</span><span lang="en">Transit / customs</span></label>
+            <label><input type="radio" name="service" value="transport"><span lang="fr">Transport seul</span><span lang="en">Transport only</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="qType"><span lang="fr">Type de marchandise</span><span lang="en">Type of goods</span></label>
+          <select id="qType" name="type" required>
+            <option value="" data-fr="Choisir…" data-en="Choose…">Choisir…</option>
+            <option data-fr="Textile, prêt-à-porter, tissus" data-en="Textiles, clothing, fabric">Textile, prêt-à-porter, tissus</option>
+            <option data-fr="Électronique, téléphones" data-en="Electronics, phones">Électronique, téléphones</option>
+            <option data-fr="Pièces auto, pneus" data-en="Auto parts, tyres">Pièces auto, pneus</option>
+            <option data-fr="Matériaux de construction" data-en="Building materials">Matériaux de construction</option>
+            <option data-fr="Mobilier, électroménager" data-en="Furniture, appliances">Mobilier, électroménager</option>
+            <option data-fr="Machines, équipements" data-en="Machinery, equipment">Machines, équipements</option>
+            <option data-fr="Denrées alimentaires" data-en="Food products">Denrées alimentaires</option>
+            <option data-fr="Autre" data-en="Other">Autre</option>
+          </select>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label class="lbl" for="qWeight"><span lang="fr">Poids (kg) ou volume (m³)</span><span lang="en">Weight (kg) or volume (m³)</span></label>
+            <input id="qWeight" name="weight" required data-ph-fr="ex. 850 kg ou 4 m³" data-ph-en="e.g. 850 kg or 4 m³">
+          </div>
+          <div class="field">
+            <label class="lbl" for="qCont"><span lang="fr">Conteneur</span><span lang="en">Container</span></label>
+            <select id="qCont" name="container">
+              <option data-fr="Groupage (LCL)" data-en="Groupage (LCL)">Groupage (LCL)</option>
+              <option>20'</option><option>40'</option><option>40' HC</option>
+              <option data-fr="Frigorifique" data-en="Reefer">Frigorifique</option>
+              <option data-fr="Je ne sais pas" data-en="Not sure">Je ne sais pas</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="q-step" data-step="1" hidden>
+        <legend class="h3"><span lang="fr">Le trajet</span><span lang="en">The route</span></legend>
+        <div class="field">
+          <span class="lbl"><span lang="fr">Mode de transport</span><span lang="en">Transport mode</span></span>
+          <div class="chips">
+            <label><input type="radio" name="mode" value="mer" checked><span lang="fr">Maritime</span><span lang="en">Sea</span></label>
+            <label><input type="radio" name="mode" value="air"><span lang="fr">Aérien</span><span lang="en">Air</span></label>
+            <label><input type="radio" name="mode" value="route"><span lang="fr">Routier</span><span lang="en">Road</span></label>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label class="lbl" for="qFrom"><span lang="fr">Origine</span><span lang="en">Origin</span></label>
+            <input id="qFrom" name="from" required list="origins" data-ph-fr="ex. Guangzhou, Yiwu" data-ph-en="e.g. Guangzhou, Yiwu">
+            <datalist id="origins"><option>Guangzhou</option><option>Yiwu</option><option>Shenzhen</option><option>Shanghai</option><option>Ningbo</option><option>Dubaï</option><option>Istanbul</option></datalist>
+          </div>
+          <div class="field">
+            <label class="lbl" for="qTo">Destination</label>
+            <input id="qTo" name="to" required list="dests" data-ph-fr="ex. Dakar, Touba, Bamako" data-ph-en="e.g. Dakar, Touba, Bamako">
+            <datalist id="dests"><option>Dakar</option><option>Thiès</option><option>Touba</option><option>Kaolack</option><option>Saint-Louis</option><option>Ziguinchor</option><option>Bamako (Mali)</option></datalist>
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="qFiles"><span lang="fr">Pièces jointes (facture, BL, photos)</span><span lang="en">Attachments (invoice, BL, photos)</span></label>
+          <label class="drop" for="qFiles">
+            <input id="qFiles" name="files" type="file" multiple>
+            <span class="drop-txt"><span lang="fr">Déposer des fichiers ou cliquer pour choisir</span><span lang="en">Drop files or click to choose</span></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q-step" data-step="2" hidden>
+        <legend class="h3"><span lang="fr">Vos coordonnées</span><span lang="en">Your details</span></legend>
+        <div class="row2">
+          <div class="field">
+            <label class="lbl" for="qName"><span lang="fr">Nom complet</span><span lang="en">Full name</span></label>
+            <input id="qName" name="name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label class="lbl" for="qCo"><span lang="fr">Entreprise (facultatif)</span><span lang="en">Company (optional)</span></label>
+            <input id="qCo" name="company" autocomplete="organization">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label class="lbl" for="qTel"><span lang="fr">Téléphone / WhatsApp</span><span lang="en">Phone / WhatsApp</span></label>
+            <div class="tel"><span>+221</span><input id="qTel" name="tel" type="tel" required autocomplete="tel-national" placeholder="77 123 45 67"></div>
+          </div>
+          <div class="field">
+            <label class="lbl" for="qMail">E-mail</label>
+            <input id="qMail" name="email" type="email" autocomplete="email">
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="qMsg"><span lang="fr">Précisions</span><span lang="en">Details</span></label>
+          <textarea id="qMsg" name="msg" rows="3"></textarea>
+        </div>
+      </fieldset>
+
+      <p class="form-msg err" id="quoteErr" role="alert"></p>
+      <div class="q-nav">
+        <button type="button" class="btn btn-ghost" id="qPrev" hidden><span lang="fr">Retour</span><span lang="en">Back</span></button>
+        <button type="button" class="btn btn-navy" id="qNext"><span lang="fr">Continuer</span><span lang="en">Continue</span></button>
+        <button type="submit" class="btn btn-crimson" id="qSend" hidden><span lang="fr">Envoyer la demande</span><span lang="en">Send request</span></button>
+      </div>
+    </form>
+    <div class="receipt" id="receipt" hidden tabindex="-1"></div>
+  </div>
+</section>
+
+<!-- ================= PARTENAIRES ================= -->
+<section class="page" data-page="partenaires" hidden>
+  <header class="page-head wrap">
+    <h1 class="display-s"><span lang="fr">Partenaires</span><span lang="en">Partners</span></h1>
+    <p class="lead"><span lang="fr">KTT s'appuie sur un réseau de partenaires professionnels en Chine, au Sénégal et dans la sous-région. Seules les collaborations validées par contrat sont affichées.</span><span lang="en">KTT relies on a network of professional partners in China, Senegal and the region. Only collaborations validated by contract are listed.</span></p>
+  </header>
+  <div class="wrap">
+    <div class="partner-feature">
+      <div>
+        <p class="crumb"><span lang="fr">Partenaire exclusif</span><span lang="en">Exclusive partner</span></p>
+        <h2 class="h3">China Cargo</h2>
+        <p><span lang="fr">Réception, enregistrement, consolidation et chargement des marchandises en Chine. Transmission des références de suivi à KTT.</span><span lang="en">Reception, registration, consolidation and loading of goods in China. Sends tracking references to KTT.</span></p>
+      </div>
+      <div class="slot big"><span lang="fr">Logo du partenaire</span><span lang="en">Partner logo</span></div>
+    </div>
+    <div class="partner-rows">
+      <div class="prow"><h3><span lang="fr">Compagnies maritimes et aériennes</span><span lang="en">Shipping lines and airlines</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div><div class="slot"></div></div></div>
+      <div class="prow"><h3><span lang="fr">Transporteurs routiers</span><span lang="en">Road carriers</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div></div></div>
+      <div class="prow"><h3><span lang="fr">Banques et prestataires de paiement agréés</span><span lang="en">Licensed banks and payment providers</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div></div></div>
+    </div>
+    <div class="band band-light">
+      <div>
+        <h2 class="h3"><span lang="fr">Vous êtes transporteur, agent ou commissionnaire&nbsp;?</span><span lang="en">Carrier, agent or broker?</span></h2>
+        <p class="muted"><span lang="fr">Parlons d'une collaboration.</span><span lang="en">Let's discuss working together.</span></p>
+      </div>
+      <a href="#contact" class="btn btn-navy"><span lang="fr">Proposer un partenariat</span><span lang="en">Propose a partnership</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="page" data-page="contact" hidden>
+  <header class="page-head wrap">
+    <h1 class="display-s"><span lang="fr">Passer nous voir à Dakar</span><span lang="en">Visit us in Dakar</span></h1>
+  </header>
+  <div class="wrap contact">
+    <div class="contact-info">
+      <address>
+        <b>KTT International</b><br>
+        Immeuble Ndindy, studio n° 1<br>
+        Avenue Malick Sy, Pompiers<br>
+        Dakar, Sénégal
+      </address>
+      <dl class="coords">
+        <dt><span lang="fr">Téléphone</span><span lang="en">Phone</span></dt><dd class="tbc">+221 — <span lang="fr">à confirmer</span><span lang="en">to be confirmed</span></dd>
+        <dt>E-mail</dt><dd class="tbc"><span lang="fr">à confirmer</span><span lang="en">to be confirmed</span></dd>
+        <dt><span lang="fr">Horaires</span><span lang="en">Hours</span></dt><dd class="tbc"><span lang="fr">Lun–Ven 8h30–18h, Sam 9h–13h (à confirmer)</span><span lang="en">Mon–Fri 8:30–18:00, Sat 9:00–13:00 (to be confirmed)</span></dd>
+      </dl>
+      <div class="hero-cta">
+        <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-crimson js-wa"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Avenue+Malick+Sy+Pompiers+Dakar"><span lang="fr">Itinéraire</span><span lang="en">Directions</span></a>
+      </div>
+      <div class="mini-map" aria-hidden="true">
+        <svg viewBox="0 0 300 180">
+          <rect width="300" height="180" fill="#EEF2F6"/>
+          <path d="M0 130 Q80 120 140 150 T300 140 V180 H0Z" fill="#D7E0EA"/>
+          <path d="M30 0 L120 180" stroke="#fff" stroke-width="10"/>
+          <path d="M0 70 L300 40" stroke="#fff" stroke-width="14"/>
+          <path d="M200 0 L170 180" stroke="#fff" stroke-width="8"/>
+          <text x="150" y="35" class="map-l" transform="rotate(-5 150 35)">Av. Malick Sy</text>
+          <circle cx="182" cy="52" r="9" fill="#B3123E"/><circle cx="182" cy="52" r="3.5" fill="#fff"/>
+          <text x="196" y="80" class="map-l b">KTT</text>
+          <text x="20" y="165" class="map-l"><tspan>Port</tspan></text>
+        </svg>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="field"><label class="lbl" for="cName"><span lang="fr">Nom</span><span lang="en">Name</span></label><input id="cName" required autocomplete="name"></div>
+      <div class="field"><label class="lbl" for="cTel"><span lang="fr">Téléphone ou e-mail</span><span lang="en">Phone or email</span></label><input id="cTel" required></div>
+      <div class="field"><label class="lbl" for="cSubj"><span lang="fr">Sujet</span><span lang="en">Subject</span></label>
+        <select id="cSubj">
+          <option data-fr="Question sur un dossier" data-en="Question about a file">Question sur un dossier</option>
+          <option data-fr="Devenir client" data-en="Become a client">Devenir client</option>
+          <option data-fr="Partenariat" data-en="Partnership">Partenariat</option>
+          <option data-fr="Autre" data-en="Other">Autre</option>
+        </select></div>
+      <div class="field"><label class="lbl" for="cMsg">Message</label><textarea id="cMsg" rows="5" required></textarea></div>
+      <button class="btn btn-navy" type="submit"><span lang="fr">Envoyer le message</span><span lang="en">Send message</span></button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= ESPACE CLIENT ================= -->
+<section class="page" data-page="espace-client" hidden>
+  <div class="wrap login-wrap">
+    <form class="login" id="loginForm">
+      <h1 class="h2"><span lang="fr">Espace client</span><span lang="en">Client area</span></h1>
+      <p class="muted"><span lang="fr">Vos devis, références, documents et l'historique de vos échanges avec KTT.</span><span lang="en">Your quotes, references, documents and history with KTT.</span></p>
+      <div class="field"><label class="lbl" for="lId"><span lang="fr">Téléphone ou e-mail</span><span lang="en">Phone or email</span></label><input id="lId" required autocomplete="username"></div>
+      <div class="field"><label class="lbl" for="lPw"><span lang="fr">Mot de passe</span><span lang="en">Password</span></label><input id="lPw" type="password" required autocomplete="current-password"></div>
+      <button class="btn btn-navy" type="submit"><span lang="fr">Se connecter</span><span lang="en">Sign in</span></button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <ul class="login-side">
+      <li><span lang="fr">Toutes vos expéditions et leur statut en un coup d'œil</span><span lang="en">All your shipments and their status at a glance</span></li>
+      <li><span lang="fr">Factures, BL et déclarations téléchargeables</span><span lang="en">Downloadable invoices, BLs and declarations</span></li>
+      <li><span lang="fr">Alertes par SMS ou e-mail à chaque changement de statut</span><span lang="en">SMS or email alerts on every status change</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <span class="foot-logo"><img src="assets/logo.jpg" alt="KTT International" width="120" height="80"></span>
+      <p class="on-dark-muted small">Key of Transit and Transport<br>Immeuble Ndindy, avenue Malick Sy, Dakar</p>
+    </div>
+    <nav aria-label="Pied de page">
+      <a href="#transit">KTT Logistics</a>
+      <a href="#china-cargo">KTT China Cargo</a>
+      <a href="#paiements">KTT Payment Services</a>
+    </nav>
+    <nav aria-label="Liens utiles">
+      <a href="#suivi"><span lang="fr">Suivre une expédition</span><span lang="en">Track a shipment</span></a>
+      <a href="#devis"><span lang="fr">Demander un devis</span><span lang="en">Request a quote</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <p class="wrap small on-dark-muted foot-legal">© 2026 KTT International. <span lang="fr">Les services de paiement seront proposés via des partenaires agréés BCEAO.</span><span lang="en">Payment services will be offered through BCEAO-licensed partners.</span></p>
+</footer>
+
+<a href="https://wa.me/" target="_blank" rel="noopener" class="wa-fab js-wa" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></symbol>
+</svg>
+
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
