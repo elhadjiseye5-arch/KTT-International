@@ -34,6 +34,7 @@ html[lang=fr] [lang=en], html[lang=en] [lang=fr]{display:none!important}
 
 /* type */
 .display{font-stretch:125%;font-weight:850;font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:.98;letter-spacing:-.025em;margin:0 0 .45em;text-wrap:balance}
+.hero-tag{display:block;margin-top:.45em;font-size:.52em;font-weight:750;font-stretch:112%;line-height:1.1;letter-spacing:-.01em;color:var(--crimson)}
 .display-s{font-stretch:125%;font-weight:820;font-size:clamp(2rem,4.2vw,3.3rem);line-height:1.02;letter-spacing:-.02em;margin:.1em 0 .4em;text-wrap:balance;max-width:20ch}
 .h2{font-stretch:112%;font-weight:780;font-size:clamp(1.6rem,2.8vw,2.3rem);line-height:1.1;letter-spacing:-.012em;margin:0 0 .5em;text-wrap:balance}
 .h3{font-stretch:108%;font-weight:750;font-size:1.3rem;line-height:1.2;margin:0 0 .7em}
@@ -377,7 +378,8 @@ address{font-style:normal;font-size:1.15rem;line-height:1.5;margin-bottom:20px}
 .services,.dock{display:none}
 @media (max-width:720px){
   .hero{padding-block:18px 26px;gap:16px}
-  .hero .display{font-size:clamp(1.5rem,7.2vw,2.1rem);line-height:1.04;margin:0}
+  .hero .display{font-size:clamp(1.6rem,8.2vw,2.4rem);line-height:1.04;margin:0}
+  .hero-tag{margin-top:.3em;font-size:.58em}
   .hero-kicker,.hero .lead,.hero-cta,.poles,.facts,.voyage-head .muted,.page[data-page=home] .band p{display:none}
   .page:not([data-page=home]) .hero-cta{display:flex}
   .services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
