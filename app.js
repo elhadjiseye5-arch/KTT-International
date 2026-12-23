@@ -116,22 +116,34 @@
     stopsG.appendChild(c);
     const li = document.createElement("li");
     li.innerHTML = `<span lang="fr">${s.fr}</span><span lang="en">${s.en}</span>`;
+    li.dataset.n = stepsOl.children.length + 1;
     stepsOl.appendChild(li);
   });
   const stops = $$(".stop"), stepLis = $$("li", stepsOl);
   const voyage = $("#voyage");
   let ticking = false;
+  // Ordinateur : le défilement fait avancer le conteneur. Téléphone : il part tout seul quand on le voit.
+  const phone = matchMedia("(max-width: 720px)"), calm = matchMedia("(prefers-reduced-motion: reduce)");
+  let sailed = 0;
   function onScroll() {
     ticking = false;
     if (voyage.offsetParent === null) return;
+    if (phone.matches) return draw(calm.matches ? 1 : sailed);
     const r = voyage.getBoundingClientRect();
-    const span = r.height - innerHeight;
-    let k = Math.min(1, Math.max(0, -r.top / (span * 0.9)));
+    draw(Math.min(1, Math.max(0, -r.top / ((r.height - innerHeight) * 0.9))));
+  }
+  new IntersectionObserver((entries, io) => {
+    if (!entries[0].isIntersecting || !phone.matches) return;
+    io.disconnect();
+    const t0 = performance.now();
+    (function step(now) { sailed = Math.min(1, Math.max(0, now - t0) / 7000); onScroll(); if (sailed < 1) requestAnimationFrame(step); })(t0);
+  }, { threshold: 0.6 }).observe($(".voyage-stage"));
+  function draw(k) {
     path.style.strokeDashoffset = L * (1 - k);
     const p = path.getPointAtLength(L * k);
     const p2 = path.getPointAtLength(Math.min(L, L * k + 1));
     const ang = Math.atan2(p2.y - p.y, p2.x - p.x) * 180 / Math.PI + 180;
-    box.setAttribute("transform", `translate(${p.x} ${p.y - 18}) rotate(${Math.max(-12, Math.min(12, (((ang % 360) + 540) % 360) - 180)) * 0.5})`);
+    box.setAttribute("transform", `translate(${p.x} ${p.y - 18}) rotate(${Math.max(-12, Math.min(12, (((ang % 360) + 540) % 360) - 180)) * 0.5}) scale(${phone.matches ? 2 : 1})`);
     let last = 0;
     STAGES.forEach((s, i) => { const on = k >= s.at - 0.001; stops[i].classList.toggle("on", on); stepLis[i].classList.toggle("on", on); if (on) last = i; });
     stepLis.forEach((li, i) => li.classList.toggle("now", i === last));

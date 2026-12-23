@@ -59,12 +59,25 @@
       </div>
     </div>
 
+    <nav class="services" aria-label="Services">
+      <a href="#china-cargo" class="svc svc-rose"><img src="assets/bateau.webp" alt="" width="340" height="180"><b><span lang="fr">Cargo Chine – Dakar</span><span lang="en">China – Dakar cargo</span></b></a>
+      <a href="#china-cargo" class="svc svc-fog"><img src="assets/avion.webp" alt="" width="400" height="150"><b><span lang="fr">Fret aérien</span><span lang="en">Air freight</span></b></a>
+      <a href="#transit" class="svc svc-fog">
+        <svg viewBox="0 0 170 100" aria-hidden="true">
+          <path d="M34 6h58l18 18v70H34z" fill="#fff" stroke="#10294F" stroke-width="4" stroke-linejoin="round"/><path d="M92 6v18h18" fill="#B6C2D1" stroke="#10294F" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M46 38h46M46 51h38M46 64h24" stroke="#B6C2D1" stroke-width="5" stroke-linecap="round"/>
+          <g transform="rotate(-14 112 66)"><circle cx="112" cy="66" r="25" fill="#fff" stroke="#B3123E" stroke-width="5"/><path d="m100 66 9 9 16-18" fill="none" stroke="#B3123E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </svg><b><span lang="fr">Dédouanement</span><span lang="en">Customs clearance</span></b></a>
+      <a href="#transit" class="svc svc-rose"><img src="assets/camion.webp" alt="" width="350" height="165"><b><span lang="fr">Livraison au Sénégal</span><span lang="en">Delivery in Senegal</span></b></a>
+      <a href="#paiements" class="svc-pay"><b><span lang="fr">Paiement des frais portuaires</span><span lang="en">Port fee payments</span></b><em class="soon"><span lang="fr">bientôt</span><span lang="en">soon</span></em></a>
+    </nav>
+
     <form class="door" id="heroTrack" autocomplete="off">
       <div class="door-ribs" aria-hidden="true"></div>
       <div class="door-plate">
         <label for="heroRef" class="door-label"><span lang="fr">Où est ma marchandise&nbsp;?</span><span lang="en">Where are my goods?</span></label>
         <div class="door-field">
-          <input id="heroRef" name="ref" placeholder="KTT-24871" data-ph-fr="Référence KTT, ex. KTT-24871" data-ph-en="KTT reference, e.g. KTT-24871" required>
+          <input id="heroRef" name="ref" placeholder="Référence KTT" data-ph-fr="Référence KTT" data-ph-en="KTT reference" required>
           <button class="btn btn-crimson" type="submit"><span lang="fr">Suivre</span><span lang="en">Track</span></button>
         </div>
         <p class="door-hint"><span lang="fr">La référence est sur votre reçu KTT.</span><span lang="en">The reference is on your KTT receipt.</span></p>
@@ -139,7 +152,7 @@
 
   <div class="band wrap">
     <div>
-      <h2 class="h2 on-dark"><span lang="fr">Un conteneur bloqué au port ? Parlons-en maintenant.</span><span lang="en">Container stuck at the port? Let's talk now.</span></h2>
+      <h2 class="h2 on-dark"><span lang="fr">Un conteneur bloqué au port ? <span style="white-space:nowrap">Parlons-en</span> maintenant.</span><span lang="en">Container stuck at the port? Let's talk now.</span></h2>
       <p class="on-dark-muted"><span lang="fr">Envoyez votre connaissement (BL) sur WhatsApp, un déclarant KTT vous rappelle.</span><span lang="en">Send your bill of lading on WhatsApp and a KTT declarant will call you back.</span></p>
     </div>
     <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-rose js-wa"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><use href="#i-wa"/></svg><span lang="fr">Envoyer mon BL</span><span lang="en">Send my BL</span></a>
@@ -554,6 +567,11 @@
   <p class="wrap small on-dark-muted foot-legal">© 2026 KTT International. <span lang="fr">Les services de paiement seront proposés via des partenaires agréés BCEAO.</span><span lang="en">Payment services will be offered through BCEAO-licensed partners.</span> <a href="/admin"><span lang="fr">Équipe KTT</span><span lang="en">KTT team</span></a></p>
 </footer>
 
+<nav class="dock" aria-label="Accès rapide">
+  <a href="#suivi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span lang="fr">Suivi</span><span lang="en">Track</span></a>
+  <a href="#devis" class="dock-main"><span lang="fr">Demander un devis</span><span lang="en">Get a quote</span></a>
+  <a href="https://wa.me/" target="_blank" rel="noopener" class="js-wa"><svg viewBox="0 0 24 24" class="wa" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
 <a href="https://wa.me/" target="_blank" rel="noopener" class="wa-fab js-wa" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
