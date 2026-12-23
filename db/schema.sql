@@ -3,7 +3,6 @@
 -- espace client, rôles internes, notifications, journalisation, paiements (phase 2).
 -- Ré-exécutable : chaque objet est créé seulement s'il n'existe pas.
 
-create extension if not exists pgcrypto;  -- gen_random_uuid()
 
 -- Mise à jour automatique de updated_at
 create or replace function set_updated_at() returns trigger language plpgsql as $$
@@ -33,6 +32,14 @@ create unique index if not exists users_email_uq on users (lower(email)) where e
 create unique index if not exists users_phone_uq on users (phone) where phone is not null;
 drop trigger if exists users_upd on users;
 create trigger users_upd before update on users for each row execute function set_updated_at();
+
+-- Sessions ouvertes de l'espace client (empreinte du jeton, jamais le jeton lui-même)
+create table if not exists sessions (
+  token_hash  text primary key,
+  user_id     uuid not null references users(id) on delete cascade,
+  expires_at  timestamptz not null,
+  created_at  timestamptz not null default now()
+);
 
 -- ───────────────────────── Dossiers d'expédition ─────────────────────────
 -- Un dossier = une référence KTT principale (KTT-24871), visible par le client.
@@ -67,9 +74,11 @@ create table if not exists shipment_refs (
   shipment_id  uuid not null references shipments(id) on delete cascade,
   kind         text not null check (kind in ('china_cargo','container','bl','awb','carrier','customs')),
   value        text not null,
-  created_at   timestamptz not null default now(),
-  unique (kind, value)
+  created_at   timestamptz not null default now()
 );
+-- En groupage, plusieurs dossiers partagent le même conteneur ou BL.
+alter table shipment_refs drop constraint if exists shipment_refs_kind_value_key;
+create unique index if not exists shipment_refs_uq on shipment_refs (shipment_id, kind, value);
 create index if not exists shipment_refs_value_idx on shipment_refs (upper(value));
 
 -- Chronologie du suivi : une ligne par statut, confirmé ou estimé
@@ -169,7 +178,7 @@ drop trigger if exists quotes_upd on quotes;
 create trigger quotes_upd before update on quotes for each row execute function set_updated_at();
 
 -- ───────────────────────── Documents ─────────────────────────
--- Fichiers stockés dans Vercel Blob ; la table garde l'adresse et le rattachement.
+-- Fiche de chaque fichier ; le contenu est dans document_files.
 create table if not exists documents (
   id           uuid primary key default gen_random_uuid(),
   shipment_id  uuid references shipments(id) on delete cascade,
@@ -187,6 +196,13 @@ create table if not exists documents (
   constraint documents_owner check (num_nonnulls(shipment_id, quote_id, payment_id) >= 1)
 );
 create index if not exists documents_ship_idx on documents (shipment_id);
+
+-- Contenu des fichiers (PDF et images, 3 Mo maximum), servi par /api/document
+create table if not exists document_files (
+  document_id  uuid primary key references documents(id) on delete cascade,
+  mime         text not null,
+  content      bytea not null
+);
 
 -- ───────────────────────── Contact et échanges ─────────────────────────
 create table if not exists contact_messages (
@@ -287,6 +303,13 @@ create table if not exists audit_log (
   created_at  timestamptz not null default now()
 );
 create index if not exists audit_log_entity_idx on audit_log (entity, entity_id, created_at desc);
+
+-- Coordonnées affichées sur le site, modifiables dans l'administration
+create table if not exists settings (
+  key         text primary key,
+  value       text not null,
+  updated_at  timestamptz not null default now()
+);
 
 -- ───────────────────────── Vue de suivi public ─────────────────────────
 -- Recherche par référence KTT OU par référence secondaire (cargo, conteneur, BL…)

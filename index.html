@@ -26,6 +26,7 @@
     <a href="#suivi"><span lang="fr">Suivi</span><span lang="en">Tracking</span></a>
     <a href="#partenaires"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a>
     <a href="#contact">Contact</a>
+    <a href="#espace-client" class="nav-account"><span lang="fr">Espace client</span><span lang="en">Client area</span></a>
   </nav>
   <div class="top-actions">
     <button class="lang" id="langBtn" type="button" aria-label="Changer de langue / Switch language">
@@ -66,7 +67,7 @@
           <input id="heroRef" name="ref" placeholder="KTT-24871" data-ph-fr="Référence KTT, ex. KTT-24871" data-ph-en="KTT reference, e.g. KTT-24871" required>
           <button class="btn btn-crimson" type="submit"><span lang="fr">Suivre</span><span lang="en">Track</span></button>
         </div>
-        <p class="door-hint"><span lang="fr">Essayez la démo&nbsp;: KTT-24871 ou KTT-24790</span><span lang="en">Try the demo: KTT-24871 or KTT-24790</span></p>
+        <p class="door-hint"><span lang="fr">La référence est sur votre reçu KTT.</span><span lang="en">The reference is on your KTT receipt.</span></p>
       </div>
       <div class="door-bars" aria-hidden="true"><i></i><i></i></div>
       <p class="door-stencil" aria-hidden="true">KTTU 220 1 · 40' HC</p>
@@ -444,12 +445,13 @@
         <h2 class="h3">China Cargo</h2>
         <p><span lang="fr">Réception, enregistrement, consolidation et chargement des marchandises en Chine. Transmission des références de suivi à KTT.</span><span lang="en">Reception, registration, consolidation and loading of goods in China. Sends tracking references to KTT.</span></p>
       </div>
-      <div class="slot big"><span lang="fr">Logo du partenaire</span><span lang="en">Partner logo</span></div>
     </div>
     <div class="partner-rows">
-      <div class="prow"><h3><span lang="fr">Compagnies maritimes et aériennes</span><span lang="en">Shipping lines and airlines</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div><div class="slot"></div></div></div>
-      <div class="prow"><h3><span lang="fr">Transporteurs routiers</span><span lang="en">Road carriers</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div></div></div>
-      <div class="prow"><h3><span lang="fr">Banques et prestataires de paiement agréés</span><span lang="en">Licensed banks and payment providers</span></h3><div class="slots"><div class="slot"></div><div class="slot"></div></div></div>
+      <div class="prow" data-cat="china_cargo" hidden><h3><span lang="fr">Cargo en Chine</span><span lang="en">Cargo in China</span></h3><div class="slots"></div></div>
+      <div class="prow" data-cat="maritime aerien" hidden><h3><span lang="fr">Compagnies maritimes et aériennes</span><span lang="en">Shipping lines and airlines</span></h3><div class="slots"></div></div>
+      <div class="prow" data-cat="transport_routier" hidden><h3><span lang="fr">Transporteurs routiers</span><span lang="en">Road carriers</span></h3><div class="slots"></div></div>
+      <div class="prow" data-cat="paiement" hidden><h3><span lang="fr">Banques et prestataires de paiement agréés</span><span lang="en">Licensed banks and payment providers</span></h3><div class="slots"></div></div>
+      <div class="prow" data-cat="autre" hidden><h3><span lang="fr">Autres partenaires</span><span lang="en">Other partners</span></h3><div class="slots"></div></div>
     </div>
     <div class="band band-light">
       <div>
@@ -474,11 +476,7 @@
         Avenue Malick Sy, Pompiers<br>
         Dakar, Sénégal
       </address>
-      <dl class="coords">
-        <dt><span lang="fr">Téléphone</span><span lang="en">Phone</span></dt><dd class="tbc">+221 — <span lang="fr">à confirmer</span><span lang="en">to be confirmed</span></dd>
-        <dt>E-mail</dt><dd class="tbc"><span lang="fr">à confirmer</span><span lang="en">to be confirmed</span></dd>
-        <dt><span lang="fr">Horaires</span><span lang="en">Hours</span></dt><dd class="tbc"><span lang="fr">Lun–Ven 8h30–18h, Sam 9h–13h (à confirmer)</span><span lang="en">Mon–Fri 8:30–18:00, Sat 9:00–13:00 (to be confirmed)</span></dd>
-      </dl>
+      <dl class="coords" id="coords"></dl>
       <div class="hero-cta">
         <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-crimson js-wa"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
         <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Avenue+Malick+Sy+Pompiers+Dakar"><span lang="fr">Itinéraire</span><span lang="en">Directions</span></a>
@@ -502,10 +500,10 @@
       <div class="field"><label class="lbl" for="cTel"><span lang="fr">Téléphone ou e-mail</span><span lang="en">Phone or email</span></label><input id="cTel" required></div>
       <div class="field"><label class="lbl" for="cSubj"><span lang="fr">Sujet</span><span lang="en">Subject</span></label>
         <select id="cSubj">
-          <option data-fr="Question sur un dossier" data-en="Question about a file">Question sur un dossier</option>
-          <option data-fr="Devenir client" data-en="Become a client">Devenir client</option>
-          <option data-fr="Partenariat" data-en="Partnership">Partenariat</option>
-          <option data-fr="Autre" data-en="Other">Autre</option>
+          <option value="dossier" data-fr="Question sur un dossier" data-en="Question about a file">Question sur un dossier</option>
+          <option value="devenir_client" data-fr="Devenir client" data-en="Become a client">Devenir client</option>
+          <option value="partenariat" data-fr="Partenariat" data-en="Partnership">Partenariat</option>
+          <option value="autre" data-fr="Autre" data-en="Other">Autre</option>
         </select></div>
       <div class="field"><label class="lbl" for="cMsg">Message</label><textarea id="cMsg" rows="5" required></textarea></div>
       <button class="btn btn-navy" type="submit"><span lang="fr">Envoyer le message</span><span lang="en">Send message</span></button>
@@ -516,7 +514,8 @@
 
 <!-- ================= ESPACE CLIENT ================= -->
 <section class="page" data-page="espace-client" hidden>
-  <div class="wrap login-wrap">
+  <div class="wrap account-wrap" id="account" hidden></div>
+  <div class="wrap login-wrap" id="loginWrap">
     <form class="login" id="loginForm">
       <h1 class="h2"><span lang="fr">Espace client</span><span lang="en">Client area</span></h1>
       <p class="muted"><span lang="fr">Vos devis, références, documents et l'historique de vos échanges avec KTT.</span><span lang="en">Your quotes, references, documents and history with KTT.</span></p>
@@ -552,7 +551,7 @@
       <a href="#contact">Contact</a>
     </nav>
   </div>
-  <p class="wrap small on-dark-muted foot-legal">© 2026 KTT International. <span lang="fr">Les services de paiement seront proposés via des partenaires agréés BCEAO.</span><span lang="en">Payment services will be offered through BCEAO-licensed partners.</span></p>
+  <p class="wrap small on-dark-muted foot-legal">© 2026 KTT International. <span lang="fr">Les services de paiement seront proposés via des partenaires agréés BCEAO.</span><span lang="en">Payment services will be offered through BCEAO-licensed partners.</span> <a href="/admin"><span lang="fr">Équipe KTT</span><span lang="en">KTT team</span></a></p>
 </footer>
 
 <a href="https://wa.me/" target="_blank" rel="noopener" class="wa-fab js-wa" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>

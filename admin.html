@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Administration KTT</title>
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="loginForm">
+    <img src="/assets/logo.jpg" alt="KTT International" width="150" height="100">
+    <h1>Administration</h1>
+    <label>Téléphone ou e-mail<input id="user" name="username" required autocomplete="username"></label>
+    <label>Mot de passe<input id="pass" name="password" type="password" required autocomplete="current-password"></label>
+    <button class="main">Se connecter</button>
+    <p class="msg" role="alert"></p>
+    <a href="/">Retour au site</a>
+  </form>
+</div>
+<div id="app" hidden>
+  <aside>
+    <a class="brand" href="/"><img src="/assets/logo.jpg" alt="Voir le site KTT" width="96" height="64"></a>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="me"><b id="meName"></b><button id="pw" type="button">Mot de passe</button><button id="out" type="button">Se déconnecter</button></div>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/admin.js"></script>
+</body>
+</html>
